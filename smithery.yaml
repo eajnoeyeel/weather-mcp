@@ -1,0 +1,7 @@
+startCommand:
+  type: stdio
+  config:
+    command: uv
+    args:
+      - run
+      - main.py
